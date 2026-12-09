@@ -1,7 +1,7 @@
 # ChronoFlux Core (`@chronoflux/core`)
 
-[![CI](https://github.com/ghanashyam03/ChronoFlux/actions/workflows/ci.yml/badge.svg)](https://github.com/ghanashyam03/ChronoFlux/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/badge/npm-v0.1.0-blue.svg)](https://github.com/ghanashyam03/ChronoFlux)
+[![CI](https://github.com/ghanashyam03/TIME-2.0/actions/workflows/ci.yml/badge.svg)](https://github.com/ghanashyam03/TIME-2.0/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/badge/npm-v0.1.0-blue.svg)](https://github.com/ghanashyam03/TIME-2.0)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-success.svg)](package.json)
