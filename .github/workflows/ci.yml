@@ -54,7 +54,8 @@ jobs:
       - name: Verify external consumer
         run: |
           cd test-consumer
-          npm install
+          # The tarball is rebuilt each run, so its checksum changes; don't verify it against the lockfile.
+          npm install --no-package-lock
           node consumer.js
           npx tsc --project tsconfig.json
           node dist-consumer/consumer.js
